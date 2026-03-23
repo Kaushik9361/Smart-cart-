@@ -1,4 +1,4 @@
-# ModernStore - eCommerce & Billing System
+# Smart cart - eCommerce & Billing System
 
 A complete, production-ready eCommerce web application with an integrated Point-of-Sale (POS) billing system. Built with modern web technologies and featuring automatic database initialization, real-time synchronization, and a beautiful, animated user interface.
 
